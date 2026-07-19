@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>白家老鹅坊 · 门头设计方案</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#f5efe8;
+  font-family:'Noto Sans SC',sans-serif;
+  color:#2c1a10;
+}
+.container{max-width:960px;margin:0 auto;padding:2rem 1.5rem 4rem}
+
+/* ===== HERO ===== */
+.hero{
+  background:#2c1a10;
+  padding:3rem 1.5rem;
+  text-align:center;
+  color:#f5efe8;
+}
+.hero h1{
+  font-family:'Noto Serif SC',serif;
+  font-size:clamp(2rem,5vw,3.5rem);
+  font-weight:900;
+  letter-spacing:6px;
+  color:#f0d4a0;
+}
+.hero p{
+  color:rgba(245,239,232,0.6);
+  font-size:0.9rem;
+  margin-top:1rem;
+  letter-spacing:2px;
+}
+
+/* ===== 门头ASCII布局 ===== */
+.ascii-section{
+  background:#fff;
+  border-radius:16px;
+  padding:2rem;
+  margin-bottom:2rem;
+  box-shadow:0 2px 12px rgba(0,0,0,0.06);
+}
+.ascii-title{
+  font-family:'Noto Serif SC',serif;
+  font-size:1.3rem;
+  color:#2c1a10;
+  margin-bottom:1rem;
+  display:flex;align-items:center;gap:0.5rem;
+}
+.ascii-box{
+  background:#1a0e08;
+  border-radius:12px;
+  padding:2rem;
+  overflow-x:auto;
+}
+.ascii-box pre{
+  font-family:'Courier New',monospace;
+  color:#f0d4a0;
+  font-size:clamp(0.75rem,1.8vw,1rem);
+  line-height:1.5;
+  white-space:pre;
+}
+.ascii-box pre em{font-style:normal;color:#e83030}
+
+/* ===== 效果图 ===== */
+.effect-section{
+  background:#fff;
+  border-radius:16px;
+  padding:2rem;
+  margin-bottom:2rem;
+  box-shadow:0 2px 12px rgba(0,0,0,0.06);
+}
+.effect-img{
+  width:100%;border-radius:12px;
+  box-shadow:0 4px 20px rgba(0,0,0,0.1);
+}
+.effect-caption{
+  text-align:center;
+  color:#7a6a5a;
+  font-size:0.85rem;
+  margin-top:1rem;
+  letter-spacing:1px;
+}
+
+/* ===== 结构说明 ===== */
+.structure{
+  background:#fff;
+  border-radius:16px;
+  padding:2rem;
+  box-shadow:0 2px 12px rgba(0,0,0,0.06);
+}
+.structure-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.5rem;
+  margin-top:1.5rem;
+}
+@media(max-width:640px){.structure-grid{grid-template-columns:1fr}}
+.struct-card{
+  background:#f5efe8;
+  border-radius:12px;
+  padding:1.5rem;
+  border-left:4px solid #8b5a30;
+}
+.struct-card .num{
+  font-family:'Noto Serif SC',serif;
+  font-size:1.8rem;
+  font-weight:900;
+  color:#8b5a30;
+  line-height:1;
+}
+.struct-card h4{
+  font-size:1rem;
+  margin:0.3rem 0 0.5rem;
+  color:#2c1a10;
+}
+.struct-card p{
+  font-size:0.85rem;
+  color:#6a5a4a;
+  line-height:1.7;
+}
+
+/* ===== 滚动屏 ===== */
+.scroll-section{
+  background:linear-gradient(135deg,#1a0e08,#2c1a10);
+  border-radius:16px;
+  padding:2rem;
+  margin:2rem 0;
+  color:#f5efe8;
+}
+.scroll-section h3{
+  font-family:'Noto Serif SC',serif;
+  color:#f0d4a0;
+  font-size:1.2rem;
+  margin-bottom:1.2rem;
+}
+.scroll-preview{
+  background:#0a0604;
+  border:2px solid #5a3a28;
+  border-radius:6px;
+  padding:1rem;
+  text-align:center;
+  overflow:hidden;
+}
+.scroll-preview p{
+  font-family:'Noto Serif SC',serif;
+  color:#e83030;
+  font-size:clamp(1rem,2vw,1.4rem);
+  letter-spacing:4px;
+  font-weight:500;
+  text-shadow:0 0 10px rgba(232,48,48,0.3);
+  white-space:nowrap;
+  animation:marquee 10s linear infinite;
+}
+@keyframes marquee{
+  0%{transform:translateX(100%)}
+  100%{transform:translateX(-200%)}
+}
+.scroll-screens{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1rem;
+  margin-top:1.2rem;
+  font-size:0.85rem;
+}
+@media(max-width:640px){.scroll-screens{grid-template-columns:1fr}}
+.scr-card{
+  background:rgba(245,239,232,0.06);
+  border:1px solid rgba(245,239,232,0.1);
+  border-radius:8px;
+  padding:1rem;
+  text-align:center;
+}
+.scr-card .num{
+  font-size:0.75rem;
+  color:rgba(240,212,160,0.5);
+  margin-bottom:0.3rem;
+}
+.scr-card .text{
+  color:#e83030;
+  font-size:0.9rem;
+  letter-spacing:2px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+  text-align:center;
+  padding:2rem;
+  font-size:0.85rem;
+  color:#6a5a4a;
+}
+.footer strong{
+  font-family:'Noto Serif SC',serif;
+  color:#8b5a30;
+  letter-spacing:2px;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>白家老鹅坊</h1>
+  <p>门头设计方案 · 锦州道店</p>
+</div>
+
+<div class="container">
+
+<!-- ASCII布局 -->
+<div class="ascii-section">
+  <div class="ascii-title">📐 门头结构设计</div>
+  <div class="ascii-box">
+<pre>┌─────────────────────────────────────┐
+│                                     │
+│    白  家  老  鹅  坊               │  ← 主招牌（做旧木底+手写体）
+│                                     │
+│      老街坊吃了二十年，手艺没变      │  ← 情怀背书（小字衬托）
+│                                     │
+│  ┌───────────────────────────────┐  │
+│  │ 每日鲜鹅·现宰现做·冻货不上桌  │  │  ← 滚动屏（红字滚动）
+│  └───────────────────────────────┘  │
+│                                     │
+│       🖊 每日鲜鹅 · 现宰现做          │  ← 小黑板
+│       🔴 基层老劳·实在做鹅           │  ← 小印章
+│                                     │
+└─────────────────────────────────────┘</pre>
+  </div>
+</div>
+
+<!-- 效果图 -->
+<div class="effect-section">
+  <div class="ascii-title">🖼️ 实景效果图</div>
+  <img class="effect-img" src="https://s3plus.sankuai.com/mzk-emergency-plan/rhino/ai-image/51e94146-6363-41cb-8a8e-32cefdda20a0.png" alt="白家老鹅坊门头效果图">
+  <p class="effect-caption">基于锦州道店实景替换效果 · 做旧中式风+滚动屏</p>
+</div>
+
+<!-- 结构说明 -->
+<div class="structure">
+  <div class="ascii-title">📋 门头分层说明</div>
+  <div class="structure-grid">
+    <div class="struct-card">
+      <div class="num">01</div>
+      <h4>🏮 主招牌（情怀担当）</h4>
+      <p>做旧木底+金铜色手写大字「白家老鹅坊」<br>Slogan：「老街坊吃了二十年，手艺没变」<br>负责→路人抬头第一眼记住店名</p>
+    </div>
+    <div class="struct-card">
+      <div class="num">02</div>
+      <h4>📺 滚动屏（品质担当）</h4>
+      <p>红字暗底电子滚动屏，三屏循环<br>核心卖点「每日鲜鹅·现宰现做·冻货不上桌」<br>负责→路过扫一眼就知道品质好</p>
+    </div>
+    <div class="struct-card">
+      <div class="num">03</div>
+      <h4>🖊️ 小黑板（细节担当）</h4>
+      <p>门旁木制小黑板，粉笔字效果<br>「每日鲜鹅·现宰现做」<br>负责→走近了能看到更多细节</p>
+    </div>
+    <div class="struct-card">
+      <div class="num">04</div>
+      <h4>🔴 小印章（品牌担当）</h4>
+      <p>右下角朱红印章<br>「基层老劳·实在做鹅」<br>负责→细看有惊喜，增加品牌厚度</p>
+    </div>
+  </div>
+</div>
+
+<!-- 滚动屏文案 -->
+<div class="scroll-section">
+  <h3>📺 滚动屏文案（三屏循环）</h3>
+  <div class="scroll-preview">
+    <p>✦ 每日鲜鹅 · 现宰现做 · 冻货不上桌 ✦ 老街坊吃了二十年，手艺没变 ✦ 白家老鹅坊 · 锦州道店 · 欢迎老邻居回家 ✦</p>
+  </div>
+  <div class="scroll-screens">
+    <div class="scr-card">
+      <div class="num">第1屏（3-5秒）</div>
+      <div class="text">每日鲜鹅 · 现宰现做 · 冻货不上桌</div>
+    </div>
+    <div class="scr-card">
+      <div class="num">第2屏（3-5秒）</div>
+      <div class="text">老街坊吃了二十年，手艺没变</div>
+    </div>
+    <div class="scr-card">
+      <div class="num">第3屏（3-5秒）</div>
+      <div class="text">白家老鹅坊 · 锦州道店 · 欢迎老邻居回家</div>
+    </div>
+  </div>
+  <p style="margin-top:1rem;font-size:0.8rem;color:rgba(245,239,232,0.5);letter-spacing:1px;">
+    ⚙️ 设置建议：红字 · 中速偏慢滚动 · 字体调至最大
+  </p>
+</div>
+
+<!-- 施工建议 -->
+<div class="structure">
+  <div class="ascii-title">🔧 施工落地建议</div>
+  <div class="structure-grid">
+    <div class="struct-card" style="border-left-color:#c83030;">
+      <div class="num" style="color:#c83030;">主招牌</div>
+      <p>材质：实木做旧处理（碳化木或仿古木雕）<br>字：铜字鎏金效果或金色漆字<br>尺寸：建议宽4-5米×高1.2米</p>
+    </div>
+    <div class="struct-card" style="border-left-color:#c83030;">
+      <div class="num" style="color:#c83030;">滚动屏</div>
+      <p>类型：P10单红LED显示屏<br>尺寸：建议宽3米×高0.4米<br>安装：嵌入招牌下方，持平墙面</p>
+    </div>
+    <div class="struct-card" style="border-left-color:#8b5a30;">
+      <div class="num" style="color:#8b5a30;">小黑板</div>
+      <p>材质：实木框+黑色哑光板<br>位置：门右侧墙面，离地1.5米<br>搭配：白色粉笔字+彩色粉笔点缀</p>
+    </div>
+    <div class="struct-card" style="border-left-color:#8b5a30;">
+      <div class="num" style="color:#8b5a30;">印章</div>
+      <p>形式：不干胶雕刻/亚克力<br>颜色：朱红（Pantone 186C）<br>位置：门头右下角，约8×8cm</p>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  <p>本方案由 <strong>苏苏</strong> 为白家老鹅坊定制</p>
+  <p style="margin-top:0.3rem;font-size:0.8rem;">美团智能版收银 · 锦州道店</p>
+</div>
+
+</body>
+</html>
